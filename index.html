@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadowbugz Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <h1>Shadowbugz Store</h1>
+  <button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+</nav>
+
+<header class="hero">
+  <h2>Produk Digital Cepat & Aman</h2>
+  <p>Pembayaran QRIS, DANA, OVO, GoPay, ShopeePay.</p>
+</header>
+
+<section class="payments">
+  <span>QRIS</span><span>DANA</span><span>OVO</span><span>GoPay</span><span>ShopeePay</span>
+</section>
+
+<section>
+  <h2>Produk</h2>
+  <div id="products" class="grid"></div>
+</section>
+
+<div id="cart" class="modal hidden">
+  <div class="box">
+    <h3>Keranjang</h3>
+    <ul id="cartItems"></ul>
+    <p>Total: <strong id="total">Rp0</strong></p>
+    <a class="btn" href="https://wa.me/6281234567890" target="_blank">Kirim Bukti via WhatsApp</a>
+    <a class="btn alt" href="https://t.me/usernamekamu" target="_blank">Telegram</a>
+    <button onclick="toggleCart()">Tutup</button>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Shadowbugz Store</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
